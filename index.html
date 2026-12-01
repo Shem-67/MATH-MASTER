@@ -365,6 +365,98 @@ header {
 }
 
 
+/* MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding-top: 65px;
+        overflow-x: hidden;
+    }
+
+    nav {
+        padding: 12px 10px;
+        justify-content: center;
+    }
+
+    .nav-link {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-link a {
+        font-size: 13px;
+    }
+
+    section {
+        min-height: auto;
+        padding: 35px 18px;
+    }
+
+    #home {
+        min-height: calc(100vh - 65px);
+        padding: 35px 20px;
+        gap: 15px;
+    }
+
+    #home h1,
+    #about h1 {
+        font-size: 29px;
+    }
+
+    #home h2,
+    #about h2 {
+        font-size: 19px;
+    }
+
+    #home p,
+    #about p,
+    .service-intro {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    #services h1,
+    #contact h1 {
+        font-size: 28px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .service-card,
+    .about-card,
+    .contact-card {
+        padding: 20px;
+    }
+
+    .service-card h2,
+    .about-card h3 {
+        font-size: 19px;
+    }
+
+    #quiz h1 {
+        font-size: 27px;
+    }
+
+    #quiz button,
+    #contact button {
+        padding: 12px 17px;
+        font-size: 15px;
+    }
+
+    #contact {
+        padding: 35px 18px;
+    }
+
+    .contact-footer {
+        margin-top: 25px;
+    }
+}
+
     </style>
 </head>
 
