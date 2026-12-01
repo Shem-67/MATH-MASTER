@@ -975,6 +975,55 @@ function endQuiz() {
         "You scored " + score + " out of " + questions.length + "!";
 }
 
+// CALCULATOR JAVASCRIPT
+
+let calcDisplay = document.getElementById("calc-display");
+
+function addNumber(number) {
+    calcDisplay.value += number;
+}
+
+function addOperator(operator) {
+    if (calcDisplay.value === "") return;
+
+    calcDisplay.value += operator;
+}
+
+function clearCalculator() {
+    calcDisplay.value = "";
+}
+
+function deleteNumber() {
+    calcDisplay.value =
+        calcDisplay.value.slice(0, -1);
+}
+
+function calculateResult() {
+    try {
+        let expression = calcDisplay.value;
+
+        if (!expression) return;
+
+        if (!/^[0-9+\-*/%.() ]+$/.test(expression)) {
+            throw new Error("Invalid input");
+        }
+
+        let result = Function(
+            '"use strict"; return (' + expression + ')'
+        )();
+
+        if (!Number.isFinite(result)) {
+            throw new Error("Invalid calculation");
+        }
+
+        calcDisplay.value = result;
+
+    } catch (error) {
+        calcDisplay.value = "Error";
+    }
+}
+
+
   </script>
 </body>
 </html>
