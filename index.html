@@ -1,0 +1,762 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+
+    <style>
+        /* Reset & Base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: #ffffff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+        }
+        .nav-link {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-link a {
+    text-decoration: none;
+    color: black;
+}
+
+body {
+    padding-top: 80px;
+}
+
+section {
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+          .nav-link a.active {
+    color: blue;
+    font-weight: bold;
+    border-bottom: 2px solid blue;
+}
+
+      
+/* Math Master Design */
+
+body {
+    background: #0b1020;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+header {
+    background: #111a30;
+}
+
+.nav-link a {
+    color: white;
+    font-size: 16px;
+}
+
+.nav-link a.active {
+    color: #38bdf8;
+    border-bottom: 2px solid #38bdf8;
+}
+
+/* Home Section */
+#home {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 40px 25px;
+    background: linear-gradient(135deg, #0b1020, #172554);
+}
+
+#home h1 {
+    font-size: 36px;
+    color: #38bdf8;
+}
+
+#home h2 {
+    font-size: 23px;
+    color: #c4b5fd;
+}
+
+#home p {
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 550px;
+    color: #d1d5db;
+}
+
+/* Buttons */
+#home button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-right: 8px;
+    margin-top: 10px;
+}
+
+/* Button hover */
+#home button:hover {
+    background: #7c3aed;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin: 8px 5px;
+    font-weight: bold;
+}
+
+.main-btn:hover {
+    background: #7c3aed;
+}
+      #quiz {
+    background: linear-gradient(135deg, #172554, #312e81);
+    color: white;
+    padding: 50px 25px;
+    min-height: 100vh;
+}
+
+#quiz h1 {
+    color: #38bdf8;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#quiz p {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+#quiz button {
+    background: #2563eb;
+    color: white;
+    padding: 14px 22px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+       
+/* ABOUT PAGE DESIGN */
+
+#about {
+    background: linear-gradient(145deg, #0b1020, #172554, #24134b);
+    color: white;
+    padding: 65px 25px;
+    min-height: 100vh;
+}
+
+#about h1 {
+    font-size: 36px;
+    color: #38bdf8;
+    margin-bottom: 12px;
+    text-shadow: 0 0 15px rgba(56,189,248,0.4);
+}
+
+#about h2 {
+    font-size: 23px;
+    color: #c4b5fd;
+    margin-bottom: 25px;
+}
+
+#about p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #dbeafe;
+    margin-bottom: 22px;
+}
+
+.about-card {
+    background: linear-gradient(135deg, #1e293b, #312e81);
+    padding: 25px;
+    border-radius: 16px;
+    margin: 25px 0;
+    border: 1px solid #6366f1;
+    box-shadow: 0 5px 20px rgba(59,130,246,0.15);
+}
+
+.about-card h3 {
+    color: #38bdf8;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    margin-bottom: 0;
+}
+
+.about-card:hover {
+    border-color: #a78bfa;
+    transform: translateY(-4px);
+    transition: 0.3s;
+}
+         
+/* SERVICES DESIGN */
+
+#services {
+    background: linear-gradient(145deg, #0b1020, #172554, #24134b);
+    color: white;
+    padding: 55px 22px;
+    min-height: 100vh;
+}
+
+#services h1 {
+    color: #38bdf8;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.service-intro {
+    color: #c4b5fd;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+}
+
+.service-card {
+    background: linear-gradient(135deg, #1e293b, #312e81);
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #6366f1;
+    box-shadow: 0 5px 20px rgba(59,130,246,0.15);
+    transition: 0.3s;
+}
+
+.service-card h2 {
+    color: #38bdf8;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #dbeafe;
+    line-height: 1.7;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: #a78bfa;
+    box-shadow: 0 8px 25px rgba(124,58,237,0.3);
+}
+   
+/* CONTACT PAGE */
+
+#contact {
+    background: linear-gradient(
+        145deg, #0b1020, #172554, #24134b
+    );
+    color: white;
+    padding: 55px 22px;
+    min-height: 100vh;
+}
+
+#contact h1 {
+    color: #38bdf8;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.contact-intro {
+    color: #c4b5fd;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.contact-card {
+    background: linear-gradient(
+        135deg, #1e293b, #312e81
+    );
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #6366f1;
+    box-shadow: 0 5px 25px rgba(59,130,246,0.2);
+}
+
+.contact-card h2 {
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#contact label {
+    color: #c4b5fd;
+    font-weight: bold;
+}
+
+#contact input,
+#contact textarea {
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #6366f1;
+    background: #0b1020;
+    color: white;
+    font-size: 15px;
+    width: 100%;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: 2px solid #38bdf8;
+}
+
+#contact button {
+    background: linear-gradient(
+        90deg, #2563eb, #7c3aed
+    );
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.contact-footer {
+    text-align: center;
+    color: #a5b4fc;
+    margin-top: 35px;
+    line-height: 1.7;
+}
+
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="#home" class="logo"></a>
+
+            <ul class="nav-link">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About  </a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#contact">Contact</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+    <!-- Page Sections -->
+
+<section id="home">
+    <h1>Welcome to Math Master!</h1>
+
+    <h2>Learn Maths. Test Yourself. Become a Master.</h2>
+
+    <p>
+        Welcome to Math Master: Battle Mode.
+        Improve your mathematics skills through
+        exciting quizzes, useful maths tools
+        and fun challenges.
+    </p>
+
+    <a href="#services" class="main-btn">Start Learning</a>
+
+<a href="#quiz" class="main-btn">Play Quiz</a> 
+</section>
+
+  
+<section id="about">
+
+    <h1>About Math Master</h1>
+
+    <h2>Making Mathematics Fun and Exciting!</h2>
+
+    <p>
+        Math Master: Battle Mode is an educational
+        platform designed to make learning
+        mathematics easier, more interesting
+        and enjoyable.
+    </p>
+
+    <p>
+        We combine mathematics tools, quizzes
+        and exciting challenges to help students
+        improve their knowledge and become
+        better problem-solvers.
+    </p>
+
+    <div class="about-card">
+        <h3>Our Mission</h3>
+        <p>
+            To make mathematics simple, fun
+            and accessible to every student.
+        </p>
+    </div>
+
+    <div class="about-card">
+        <h3>Our Vision</h3>
+        <p>
+            To inspire students to become
+            confident mathematical thinkers.
+        </p>
+    </div>
+
+</section>
+
+
+<section id="services">
+
+    <h1>Explore Our Services</h1>
+
+    <p class="service-intro">
+        Everything you need to become a
+        mathematics master!
+    </p>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <h2>🧮 Maths Calculator</h2>
+            <p>
+                Solve mathematical problems
+                quickly and easily.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h2>⚔️ Math Battle Quiz</h2>
+            <p>
+                Test your knowledge with
+                exciting maths questions.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h2>🎯 Practice Zone</h2>
+            <p>
+                Practise different topics
+                and improve your skills.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h2>🔥 Challenge Mode</h2>
+            <p>
+                Take on difficult questions
+                and push your limits.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="quiz">
+
+    <h1>⚔️ Math Battle Arena</h1>
+
+    <p>Choose your difficulty and test your skills!</p>
+
+    <div id="quiz-start">
+
+        <h2>Select Your Level</h2>
+
+        <button onclick="startQuiz('easy')">
+            Easy
+        </button>
+
+        <button onclick="startQuiz('medium')">
+            Medium
+        </button>
+
+        <button onclick="startQuiz('hard')">
+            Hard
+        </button>
+
+    </div>
+
+    <div id="quiz-box" style="display:none;">
+
+        <h2 id="question">Question appears here</h2>
+
+        <p id="progress">Question 1/10</p>
+
+        <p id="timer">Time: 30</p>
+
+        <div id="answers"></div>
+
+        <p id="feedback"></p>
+
+        <p id="score">Score: 0</p>
+
+    </div>
+
+    <div id="quiz-result" style="display:none;">
+
+        <h2>Battle Completed!</h2>
+
+        <p id="final-score"></p>
+
+        <button onclick="location.reload()">
+            Play Again
+        </button>
+
+    </div>
+
+</section>
+
+
+   
+<section id="contact">
+
+    <h1>Get In Touch</h1>
+
+    <p class="contact-intro">
+        Have a question about Math Master?
+        We'd love to hear from you!
+    </p>
+
+    <div class="contact-card">
+
+        <h2>Send Us a Message</h2>
+
+        <form id="contactForm">
+
+            <label>Your Name</label>
+            <input type="text"
+            placeholder="Enter your name"
+            required>
+
+            <label>Email Address</label>
+            <input type="email"
+            placeholder="Enter your email"
+            required>
+
+            <label>Your Message</label>
+            <textarea
+            placeholder="Write your message here..."
+            rows="5"
+            required></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+        <p id="contactStatus"></p>
+
+    </div>
+
+    <p class="contact-footer">
+        Learn More. Practise More. Become a Master.
+    </p>
+
+</section>
+
+
+  <!-- Scrollspy JavaScript using IntersectionObserver -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const sections = document.querySelectorAll("section");
+      const navLinks = document.querySelectorAll(".nav-link a");
+
+      const observerOptions = {
+        root: null,
+        rootMargin: "0px",
+        threshold: 0.6 // Trigger when 60% of the section is visible
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute("id");
+            navLinks.forEach((link) => {
+              link.classList.remove("active");
+              if (link.getAttribute("href") === `#${id}`) {
+                link.classList.add("active");
+              }
+            });
+          }
+        });
+      }, observerOptions);
+
+      sections.forEach((section) => {
+        observer.observe(section);
+      });
+    });
+   
+       
+let score = 0;
+let questionNumber = 0;
+let questions = [];
+let timer;
+let timeLeft = 30;
+
+const quizQuestions = {
+    easy: [
+        {q:"5 + 7", a:["10","12","14","15"], c:"12"},
+        {q:"9 × 3", a:["18","27","21","24"], c:"27"},
+        {q:"20 - 8", a:["10","12","14","16"], c:"12"},
+        {q:"36 ÷ 6", a:["5","6","7","8"], c:"6"},
+        {q:"10 × 5", a:["40","45","50","55"], c:"50"}
+    ],
+    medium: [
+        {q:"15 × 4", a:["45","50","60","65"], c:"60"},
+        {q:"144 ÷ 12", a:["10","11","12","14"], c:"12"},
+        {q:"25% of 200", a:["25","40","50","75"], c:"50"},
+        {q:"12²", a:["124","144","122","164"], c:"144"},
+        {q:"45 + 38", a:["73","83","93","85"], c:"83"}
+    ],
+    hard: [
+        {q:"15²", a:["125","200","225","250"], c:"225"},
+        {q:"√169", a:["11","12","13","14"], c:"13"},
+        {q:"12 × 15", a:["160","170","180","190"], c:"180"},
+        {q:"20% of 450", a:["80","90","100","110"], c:"90"},
+        {q:"7³", a:["243","343","443","333"], c:"343"}
+    ]
+};
+
+function startQuiz(level) {
+    score = 0;
+    questionNumber = 0;
+
+    questions = [...quizQuestions[level]];
+// Shuffle the questions randomly
+for (let i = questions.length - 1; i > 0; i--) {
+    let j = Math.floor(Math.random() * (i + 1));
+
+    [questions[i], questions[j]] = [questions[j], questions[i]];
+}
+    document.getElementById("quiz-start").style.display = "none";
+    document.getElementById("quiz-result").style.display = "none";
+    document.getElementById("quiz-box").style.display = "block";
+
+    showQuestion();
+}
+
+function showQuestion() {
+    if (questionNumber >= questions.length) {
+        endQuiz();
+        return;
+    }
+
+    clearInterval(timer);
+    timeLeft = 30;
+
+    const current = questions[questionNumber];
+
+    document.getElementById("question").textContent =
+        current.q;
+
+    document.getElementById("progress").textContent =
+        "Question " + (questionNumber + 1) + "/5";
+
+    document.getElementById("score").textContent =
+        "Score: " + score;
+
+    document.getElementById("feedback").textContent = "";
+
+    document.getElementById("timer").textContent =
+        "Time: " + timeLeft;
+
+    const answers = document.getElementById("answers");
+    answers.innerHTML = "";
+
+    current.a.forEach(answer => {
+        const button = document.createElement("button");
+
+        button.textContent = answer;
+
+       button.onclick = () => checkAnswer(answer);
+
+        answers.appendChild(button);
+    });
+
+    timer = setInterval(() => {
+        timeLeft--;
+
+        document.getElementById("timer").textContent =
+            "Time: " + timeLeft;
+
+        if (timeLeft <= 0) {
+            clearInterval(timer);
+            questionNumber++;
+            showQuestion();
+        }
+    }, 1000);
+}
+
+function checkAnswer(answer) {
+    clearInterval(timer);
+
+    const current = questions[questionNumber];
+
+    if (answer === current.c) {
+    score++;
+    feedback.textContent = "Correct! 🎉";
+    feedback.style.color = "#00ff88";
+} else {
+    feedback.textContent = "Wrong! Correct answer: " + current.c;
+    feedback.style.color = "#ff4444";
+}
+
+    document.getElementById("score").textContent =
+        "Score: " + score;
+
+    document.getElementById("answers").innerHTML = "";
+
+    questionNumber++;
+
+    setTimeout(showQuestion, 1200);
+}
+
+function endQuiz() {
+    clearInterval(timer);
+
+    document.getElementById("quiz-box").style.display = "none";
+    document.getElementById("quiz-result").style.display = "block";
+
+    document.getElementById("final-score").textContent =
+        "You scored " + score + " out of " + questions.length + "!";
+}
+
+  </script>
+</body>
+</html>
